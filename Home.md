@@ -1,6 +1,6 @@
 The name "Argos" refers to having multiple "viewpoints".
 
-Argos is a Web service for managing concurrent categorisation systems. It is used for knowledge management (see Agorae) and qualitative analysis of documents (see Porphyry and LaSuli).
+Argos is a Web service for managing concurrent categorisation systems. It is used for knowledge management (see [Agorae](http://agorae.sourceforge.net/)) and qualitative analysis of documents (see [Porphyry](http://porphyry.sourceforge.net/) and [LaSuli](http://lasuli.sourceforge.net/)).
 
 Credits
 -------
